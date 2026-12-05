@@ -1,34 +1,37 @@
-# Quality View
+# Quality View — QV
 
-🌐 **Site publicado:** https://sidineyr.github.io/qv/
+**[Abrir o questionário](https://sidineyr.github.io/qv/)**
 
-Aplicação web estática para responder e visualizar um questionário de qualidade de vida.
+Aplicação web educativa para refletir sobre seis dimensões de bem-estar por meio de 24 perguntas, histórico local e visualização das respostas.
 
-## Páginas
+## Para que usar
 
-- `index.html`: questionário progressivo com salvamento automático.
-- `dashboard.html`: resultados, histórico local e exportação CSV.
+Responda ao questionário, observe o painel e registre uma pergunta para refletir sobre a sua rotina. Os resultados descrevem as respostas e os critérios do aplicativo. Não constituem diagnóstico, avaliação clínica ou prova de validade psicométrica.
 
-## Privacidade
+## O que está disponível
 
-As respostas ficam apenas no `localStorage` do navegador. Nenhuma informação é enviada a servidor.
+- index.html: questionário progressivo, com rascunho no navegador;
+- dashboard.html: resultados, histórico local e exportação CSV;
+- convertquestionario.py: conversão de rascunhos numerados em TXT para JSON, sem alterar o questionário publicado.
 
-## Publicação
+O site é estático e não exige etapa de build. O conversor tem testes próprios:
 
-O site é compatível com GitHub Pages e não exige etapa de build.
+    python3 -m unittest discover -s tests -v
 
-## Ferramentas de apoio
+## Privacidade e acessos
 
-O arquivo `convertquestionario.py` converte rascunhos numerados em TXT para JSON sem alterar o questionário publicado. Exemplo: `python convertquestionario.py rascunho.txt -o rascunho.json`. Testes do conversor: `python -m unittest discover -s tests -v`.
+As respostas e o histórico ficam no localStorage do navegador. A aplicação não envia essas respostas para análise em servidor. Limpar os dados do navegador pode apagar esse histórico; a exportação permite guardar uma cópia.
 
-## Autoria e créditos
+O carregamento do site usa a infraestrutura de hospedagem e um contador externo Hits. Esses serviços recebem dados técnicos da conexão, como endereço IP, e não recebem as respostas do questionário. O indicador mede carregamentos, não pessoas únicas, e conta desde 06/11/2026. O histórico do antigo VisitorBadge não foi transferido.
 
-- Idealização, direção e decisões editoriais: **Sidiney Rodrigues**.
-- Arquitetura, programação, experiência, acessibilidade, testes e documentação: desenvolvimento assistido por **OpenAI Codex**, sob direção humana.
+## Autoria e condições
 
-O Quality View é um projeto independente. A menção às tecnologias utilizadas não representa patrocínio, parceria formal ou aprovação institucional do conteúdo.
+Idealização, direção e decisões editoriais: **Sidiney Rodrigues**. Desenvolvimento assistido por OpenAI Codex, sob direção humana. A menção à tecnologia não representa parceria ou endosso. Consulte LICENSE e as indicações dos materiais.
 
-## Contador de acessos
+## English
 
-A página inicial exibe um badge público de acessos fornecido pelo Visitor Badge. Ele contabiliza carregamentos da página, não visitantes únicos, e não tem acesso às respostas armazenadas localmente pelo QV.
+An educational reflection tool with 24 questions, six wellbeing dimensions, local history and CSV export. Results are descriptive and are not clinical diagnoses or evidence of psychometric validity. Responses stay in the browser; hosting and the Hits access counter receive technical connection data, not the answers.
 
+## Español
+
+Herramienta educativa de reflexión con 24 preguntas, seis dimensiones de bienestar, historial local y exportación CSV. Los resultados son descriptivos; no constituyen diagnóstico clínico ni evidencia de validez psicométrica. Las respuestas permanecen en el navegador; el alojamiento y el contador Hits reciben datos técnicos de conexión, no las respuestas.
