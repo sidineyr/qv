@@ -1,5 +1,7 @@
 # Quality View — QV
 
+**Protótipo educacional.** Como interpretar variações nas próprias respostas? Preencha o questionário com um perfil fictício e compare as dimensões no gráfico. Evite conclusões clínicas. Código sob [licença MIT](LICENSE).
+
 **[Abrir o questionário](https://sidineyr.github.io/qv/)**
 
 Aplicação web educativa para refletir sobre seis dimensões de bem-estar por meio de 24 perguntas, histórico local e visualização das respostas.
