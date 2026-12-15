@@ -6,19 +6,19 @@ Acompanhar a indexação do questionário.
 
 ## Feito
 
-O README aponta para https://sidineyr.github.io/qv/.
+A URL https://sidineyr.github.io/qv/ coincide na canonical e nos sitemaps local e central. O [robots.txt](https://sidineyr.github.io/robots.txt) permite rastreamento. Conferência no código em 14/12/2026.
 
 ## Pendente
 
-Validar verificação do Google e sitemap na versão publicada.
+Conferir a resposta publicada e o arquivo de verificação.
 
 ## Bloqueado
 
-Indexação efetiva sem confirmação do Search Console.
+A inclusão no índice depende de confirmação no Search Console.
 
 ## Próximo passo
 
-Comparar a URL canônica com o sitemap e inspecionar a URL.
+Inspecionar a URL publicada. Reabrir a revisão de configuração apenas se houver alteração ou erro.
 
 ## Links
 
